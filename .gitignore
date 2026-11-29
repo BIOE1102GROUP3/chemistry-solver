@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.zip
+.claude/
+.vercel/
+.DS_Store
+Thumbs.db
+*.log
+# Course material and design mock-ups are not published publicly
+Reference/
