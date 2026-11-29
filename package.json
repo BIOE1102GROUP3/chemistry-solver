@@ -11,7 +11,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "report": "tsx scripts/generate-report.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "deploy": "node scripts/deploy-pages.mjs"
   },
   "dependencies": {
     "@fontsource/inter": "^5.1.0",

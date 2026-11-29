@@ -4,6 +4,8 @@ A browser-based chemistry solver for **Chemistry for Engineers, Module 5: Stoich
 
 Built with React, TypeScript and Vite. All calculations run in the browser. The app needs no server, database or API keys.
 
+**Live version:** https://adambeans2008.github.io/chemistry-solver/
+
 ---
 
 ## 1. Requirements
@@ -38,6 +40,7 @@ Then open **http://localhost:5173** in your browser. Press `Ctrl + C` in the ter
 | `npm test` | Runs the automated test suite (121 tests) |
 | `npm run report` | Runs the verification suite and regenerates `TESTING_REPORT.md` and `MODULE_AUDIT.md` |
 | `npm run build` | Type-checks and builds the production version into `dist/` |
+| `npm run deploy` | Builds and publishes the site to GitHub Pages (`gh-pages` branch) |
 | `npm run preview` | Serves the production build at http://localhost:4173 |
 | `python scripts/independent_check.py` | Independent re-calculation of the expected answers (optional; needs Python 3) |
 
@@ -82,15 +85,17 @@ MODULE_AUDIT.md    corrections to the source module
 DEMO_GUIDE.md      short guide for presenting the app
 ```
 
-## 7. Deploying online (Vercel)
+## 7. Deploying online (GitHub Pages)
 
-The project is a standard Vite app, so Vercel detects it with no extra configuration:
+The live site is hosted free on GitHub Pages from this repository. To publish an update:
 
-- Framework preset: **Vite**
-- Build command: `npm run build`
-- Output directory: `dist`
+```
+npm run deploy
+```
 
-Import the GitHub repository at https://vercel.com/new, keep the defaults and click **Deploy**.
+This builds the app and pushes `dist/` to the `gh-pages` branch. GitHub serves it at https://adambeans2008.github.io/chemistry-solver/ within a minute or two. The first time, GitHub Pages must be set to **Settings → Pages → Source: Deploy from a branch → `gh-pages` / root**.
+
+The build uses relative paths (`base: './'` in `vite.config.ts`), so the same `dist/` folder also works on Vercel, Netlify or any static host.
 
 ## 8. Credits
 
