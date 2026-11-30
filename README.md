@@ -4,7 +4,9 @@ A browser-based chemistry solver for **Chemistry for Engineers, Module 5: Stoich
 
 Built with React, TypeScript and Vite. All calculations run in the browser. The app needs no server, database or API keys.
 
-**Live version:** https://adambeans2008.github.io/chemistry-solver/
+**Live version:** https://bioe1102group3.github.io/chemistry-solver/  
+**Source code:** https://github.com/BIOE1102GROUP3/chemistry-solver  
+**Made by:** Group 3 – BIOE1102
 
 ---
 
@@ -93,7 +95,7 @@ The live site is hosted free on GitHub Pages from this repository. To publish an
 npm run deploy
 ```
 
-This builds the app and pushes `dist/` to the `gh-pages` branch. GitHub serves it at https://adambeans2008.github.io/chemistry-solver/ within a minute or two. The first time, GitHub Pages must be set to **Settings → Pages → Source: Deploy from a branch → `gh-pages` / root**.
+This builds the app and pushes `dist/` to the `gh-pages` branch. GitHub serves it at https://bioe1102group3.github.io/chemistry-solver/ within a minute or two. The first time, GitHub Pages must be set to **Settings → Pages → Source: Deploy from a branch → `gh-pages` / root**.
 
 The build uses relative paths (`base: './'` in `vite.config.ts`), so the same `dist/` folder also works on Vercel, Netlify or any static host.
 
